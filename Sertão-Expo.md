@@ -1,5 +1,3 @@
-![](./img/capa-sertao-dev.jpeg)
-
 ## 🌵 O que é ?
 
 O Sertão Expo é uma iniciativa que visa a capacitação dos colaboradores da Sertão Dev. nos reunimos para uma talk apresentada por algum colaborador. Nossos encontros no Sertão Expo são uma oportunidade valiosa para compartilhar conhecimento, experiências e fortalecer ainda mais nossa comunidade de desenvolvedores. Proporcionando aprendizado contínuo e inspiração para todos os participantes.
