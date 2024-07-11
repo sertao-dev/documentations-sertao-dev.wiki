@@ -1,6 +1,3 @@
-![](./img/capa-sertao-dev.jpeg)
-
-
 ## 🔄 O que é ?
 
 A retrospectiva é uma cerimônia que ocorre ao final de cada mês, onde a equipe se reúne para refletir sobre o que foi positivo, o que pode ser melhorado e as ações que devem ser tomadas no próximo mês. O objetivo é identificar oportunidades de melhoria, compartilhar feedbacks e promover a evolução contínua do time.
