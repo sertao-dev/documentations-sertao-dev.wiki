@@ -1,5 +1,3 @@
-![](./img/capa-sertao-dev.jpeg)
-
 ##  ☀️	O que é ? 
 
 A daily é uma reunião diária que tem como objetivo principal manter a equipe alinhada e informada sobre o que está sendo feito, o que será feito, se há algum impedimento para a realização das atividades e agradecimento a alguém que tenha fornecido ajuda ou suporte durante as atividades.
