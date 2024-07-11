@@ -2,7 +2,7 @@
 # Você é novo por aqui? 🤔
 ### Então acesse os links abaixo e saiba mais sobre o que a Sertão Dev faz no dia-a-dia.
 
-### [1:1](1%3A1.md)
+### [1:1](https://github.com/sertao-dev/documentations-sertao-dev/wiki/1:1)
 ### [Daily](daily.md)
 ### [Poker Planning](pokerPlanning.md)
 ### [Retrospectiva](retrospectiva.md)
