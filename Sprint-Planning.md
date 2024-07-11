@@ -1,5 +1,3 @@
-![](./img/capa-sertao-dev.jpeg)
-
 ## 🚀 O que é ?
 
 O Sprint Planning é uma cerimônia que ocorre no início de cada sprint, onde a equipe se reúne para planejar e definir as atividades que serão realizadas durante o ciclo. O objetivo é alinhar as expectativas, definir as metas e prioridades da sprint.
